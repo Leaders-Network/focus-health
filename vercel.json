@@ -3,9 +3,5 @@
   "installCommand": "npm install --prefix frontend",
   "outputDirectory": "frontend/.next",
   "framework": "nextjs",
-  "functions": {
-    "api/**/*.js": {
-      "maxDuration": 30
-    }
-  }
+  "root": "."
 }
